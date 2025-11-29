@@ -1,2 +1,1 @@
-# project-ideas
-A collection of innovative project ideas and concepts to explore and develop.
+This repository contains a collection of innovative project ideas and concepts to explore.
